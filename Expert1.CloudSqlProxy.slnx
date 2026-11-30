@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleTest/ConsoleTest.csproj" />
+  <Project Path="Expert1.CloudSqlProxy/Expert1.CloudSqlProxy.csproj" />
+  <Project Path="WebAPITest/WebAPITest.csproj" />
+</Solution>
