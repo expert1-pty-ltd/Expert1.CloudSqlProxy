@@ -13,7 +13,7 @@ This project provides a .NET library for creating and managing secure connection
 
 ## Prerequisites
 
-- .NET 8, .NET 9, or .NET 10
+- .NET 8, .NET 9, .NET 10, or .NET 11
 - Google Cloud SDK
 - Google Cloud SQL instance
 
